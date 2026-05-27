@@ -1,0 +1,13 @@
+{
+    "name": "GFPV Link",
+    "author": "Arnaud Morin",
+    "author_uri": "https://github.com/arnaudmorin",
+    "description": "Publishes heats, results, rankings and brackets live to GFPV Link (link.gfpv.fr)",
+    "info_uri": "https://github.com/arnaudmorin/RotorHazard-GFPV-Link",
+    "license": "APACHE",
+    "license_uri": "https://github.com/arnaudmorin/RotorHazard-GFPV-Link/blob/main/LICENSE",
+    "version": "2.0.0",
+    "required_rhapi_version": "1.7",
+    "update_uri": null,
+    "text_domain": null
+}
